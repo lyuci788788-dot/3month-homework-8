@@ -125,16 +125,24 @@
 
 // let arr = ["A", "B", "C", "D", "E"]
 
-// function mySplice(arr, start, deleteCount) {
+// function mySplice(arr, start, deleteCount, ...items) {
 //   let result = []
+//   let removed = []
+
 //   for (let i = 0; i < start; i++) {
 //     result.push(arr[i])
-
+//   }
+//   for (let i = 0; i < items.length; i++) {
+//     result.push(items[i])
 //   }
 //   for (let i = start + deleteCount; i < arr.length; i++) {
 //     result.push(arr[i])
 //   }
-//   return result
+  
+//   for (let i = start; i < start+deleteCount; i++) {
+//     removed.push(arr[i])    
+//   }
+//   return arr
 // }
-// console.log(mySplice(arr, 1, 2));
+// console.log(mySplice(arr, 1, 2, "X", "C"));
 
