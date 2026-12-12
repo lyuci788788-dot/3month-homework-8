@@ -138,11 +138,126 @@
 //   for (let i = start + deleteCount; i < arr.length; i++) {
 //     result.push(arr[i])
 //   }
-  
+
 //   for (let i = start; i < start+deleteCount; i++) {
 //     removed.push(arr[i])    
 //   }
-//   return arr
+//     arr.length = 0
+//   for (let i = 0; i < result.length; i++) {
+//     arr.push(result[i])
+//   }
+//   return removed
 // }
 // console.log(mySplice(arr, 1, 2, "X", "C"));
+// console.log(arr);
 
+//QO'SHIMCHA
+
+//1-masala
+
+// function reverseArray(arrNums) {
+
+//   let revers = arrNums.reverse()
+
+//   return revers
+// }
+// console.log(reverseArray([1, 2, 3, 4, 5]));
+
+//2-masala
+
+// function combineArrays(arr1, arr2) {
+//   let result = arr1.concat(arr2)
+//   return result
+// }
+// console.log(combineArrays(["A", "B"], ["C", "D"]));
+
+//3-mashq
+
+// function makeSentence(params) {
+//   let result = params.join(" ")
+//   return result
+// }
+// console.log( makeSentence(["JavaScript", "is", "fun"]));
+
+//4-mashq
+
+// function flattenArray(params) {
+//   let result = params.flat(Infinity)
+//   return result
+// }
+// console.log(flattenArray([1, [2, [3, 4]], [5, [6]]]));
+
+//5-mashq
+
+// function removeDuplicates(arr) {
+// let result = [] 
+//   for (let i = 0; i < arr.length; i++) {
+//     if(!result.includes(arr[i])){
+//       result.push(arr[i])
+//     }
+//   }
+// return result
+// }
+// console.log(removeDuplicates([1, 2, 2, 3, 3, 4, 4]));
+
+//6-mashq
+
+// function splitNumbers(...nums) {
+
+//   let positiv = nums.filter((num) => num > 0)
+//   let negativ = nums.filter((num) => num < 0)
+//   let obj = {
+//   positiv: positiv,
+//   negtiv: negativ
+// }
+//   return obj
+// }
+// console.log(splitNumbers(5, -2, 8, -7, 0));
+
+// 7-masala
+
+// function doubleValues(number) {
+//   let result = number.flatMap(function(item){
+//     return [item,item ** 2]
+//   })
+//   return result
+// }
+// console.log(doubleValues([2, 3, 4]));
+
+//8-mashq
+
+// function calculateTotal(arr) {
+//   let sum = arr.reduce(function(num1, item){
+//     return num1 + item
+//   },0)
+//   return sum
+// }
+// console.log(calculateTotal([10, 20, 30, 40]));
+
+//9-mashq
+// let user = {
+//   name: "Lyuci",
+//   age: 16
+// }
+
+// let additional = {
+//   city: "Xorazm",
+//   hobby: "Blender"
+// }
+// function combineObjects(item1, item2) {
+//   let result = {...item1, ...item2}
+//   return result
+// }
+
+// console.log(combineObjects(user, additional));
+
+//10-mashq
+// function longestWord(arr) {
+
+// let result = arr.reduce((arr1, arr2) =>{
+//   return arr2.length > arr1.length ? arr2 : arr1},"")
+
+// return result
+// }
+
+// console.log(longestWord(["cat", "elephant", "dog", "tiger"]));
