@@ -261,3 +261,73 @@
 // }
 
 // console.log(longestWord(["cat", "elephant", "dog", "tiger"]));
+
+//11-mashq
+
+// function removeDuplicates(arr) {
+//   let result = []
+//   for (let i = 0; i < arr.length; i++) {
+//     if(!result.includes(arr[i])){
+//       result.push(arr[i])
+//     }
+//   }
+//   return result
+// }
+// console.log(removeDuplicates([5, 2, 5, 3, 2, 8, 3]));
+
+//12-mashq
+
+// function secondLargest(arr) {
+// let filter = arr.toSorted(function(a,b){
+//   return a - b
+// })
+// return filter.at(-2)
+// }
+
+// console.log(secondLargest([10, 5, 20, 8, 15]));
+
+//13-mashq
+
+// function countWords(str) {
+//   let split = str.split(" ")
+// let rsult = 0
+//   for (let i = 0; i < split.length; i++) {
+//     rsult += 1
+//   }
+//   return rsult
+// }
+// console.log(countWords("JavaScript is very interesting"));
+
+//14-mashq
+// function findCommon(arr1, arr2) {
+// let result = []
+// for (let i = 0; i < arr1.length; i++) {
+//   if (arr2.includes(arr1[i])) {
+//     result.push(arr1[i])
+//   }
+// }
+// return result
+// }
+// console.log(findCommon([1, 2, 3, 4], [3, 4, 5, 6]));
+
+//15-mashq
+
+// function reverseWords(str) {
+//   let words = str.split(' ')
+//   let result = []
+
+//   for (let i = 0; i < words.length; i++) {
+//     let reversedWord = ""
+//     for (let j = words[i].length - 1; j >= 0; j--) {
+//       reversedWord += words[i][j]
+//     }
+//     result.push(reversedWord)
+//   }
+//   return result.join(' ')
+// }
+
+// console.log(reverseWords("hello world javascript"))
+
+
+//16-mashq
+
