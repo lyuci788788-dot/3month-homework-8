@@ -299,6 +299,7 @@
 // console.log(countWords("JavaScript is very interesting"));
 
 //14-mashq
+
 // function findCommon(arr1, arr2) {
 // let result = []
 // for (let i = 0; i < arr1.length; i++) {
@@ -331,3 +332,80 @@
 
 //16-mashq
 
+// let users = [
+//   { name: "Alex", skills: ["HTML", "CSS"] },
+//   { name: "Sam", skills: ["JavaScript", "React"] },
+//   { name: "Max", skills: ["Blender", "HTML"] }
+// ]
+
+// function getAllSkills(user) {
+//   let sum = []
+// let a = user.forEach(function(skil) {
+//   sum.push(skil.skills)
+// });
+// let result = sum.flat(Infinity)
+// return result
+// }
+// console.log(getAllSkills(users));
+
+//17-mashq
+
+// function findPairs(arr, num) {
+//   let result = []
+//   for (let i = 0; i < arr.length; i++) {
+//     for (let j = i +1; j < arr.length; j++) {
+//       if (arr[i] + arr[j] === num) {
+//       result.push([arr[i], arr[j]])
+//     }
+//     }
+//   }
+//  return result
+// }
+// console.log(findPairs([1, 2, 3, 4, 5, 6], 7));
+
+//18-mashq
+// function groupWords(arr) {
+//   let ABS = {
+//     a: [],
+//     b: [],
+//     c: []
+//   }
+//   for (let i = 0; i < arr.length; i++) {
+
+//   if (arr[i].startsWith("a")) {
+//       ABS.a.push(arr[i])
+//   } else if (arr[i].startsWith("b")) {
+//       ABS.b.push(arr[i])
+//     } else if (arr[i].startsWith("c")) {
+//       ABS.c.push(arr[i])
+//   }
+//   }
+
+//   return ABS
+// }
+
+// console.log(groupWords(["apple", "ant", "banana", "book", "cat"]));
+
+//19-mashq
+
+// function mostFrequent(arr) {
+//   let counts = {}
+//   let maxCount = 0
+//   let mostFrequentItem = null
+
+//   for (let i = 0; i < arr.length; i++) {
+//     let item = arr[i]
+    
+//     counts[item] = (counts[item] || 0) + 1
+
+//     if (counts[item] > maxCount) {
+//       maxCount = counts[item]
+//       mostFrequentItem = item
+//     }
+//   }
+//   return mostFrequentItem
+// }
+
+// console.log(mostFrequent([1, 2, 2, 3, 3, 3, 4, 2]));
+
+//20=mashq
